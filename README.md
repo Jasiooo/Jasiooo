@@ -12,7 +12,6 @@ Web developer. I build websites and web apps for clients: company sites, SaaS pa
 | [vextio.pl](https://vextio.pl) | Vextio Solutions: React web apps, admin panels and SaaS platforms |
 | [alekspowercoach.pl](https://alekspowercoach.pl) | Personal trainer in Warsaw: 1:1 coaching and online plans |
 | [akademianautica.pl](https://akademianautica.pl) | Sailing and motorboat school in Warsaw: skipper and boat licence courses |
-| wingsuit.cloud | Wingsuit school with a real-time 3D flyer over an aerial map of the drop zone (launching soon) |
 
 ### Stack
 
